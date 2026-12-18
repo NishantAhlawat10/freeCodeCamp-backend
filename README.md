@@ -14,5 +14,5 @@ To run any project locally:
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/NishantAhlawat10/freeCodeCamp-backend.git](https://github.com/NishantAhlawat10/freeCodeCamp-backend.git)
+   git clone https://github.com/NishantAhlawat10/freeCodeCamp-backend.git
    cd freeCodeCamp-backend
